@@ -1,9 +1,5 @@
 <h1 align="center">Hi there, I'm Ilhaan 💗</h1>
 
-<p align="center">
-  <img src="github-dp-robot.jpg" width="160" alt="My pink robot mascot" />
-</p>
-
 <p align="center"><b>Senior Service Desk Analyst</b> · NHS · London 📍</p>
 
 <p align="center"><i>Fixing things properly so they stay fixed, and building my way into cloud &amp; infrastructure ✨</i></p>
