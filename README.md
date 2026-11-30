@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| 🌱 **Learning** | Azure (AZ-900, AZ-140), CompTIA Network+, PowerShell, Python |
+| 🌱 **Learning** | Azure (AZ-900, AZ-140), CompTIA Network+ & Security +, PowerShell, Python |
 | 🛠️ **Building** | My first lab write-up: Azure VM backup and restore |
 | 🎯 **Next up** | Git workflows, small PowerShell scripts, the Azure Cloud Resume Challenge |
 | 💬 **Ask me about** | Microsoft 365, Active Directory, ServiceNow, service desk triage |
