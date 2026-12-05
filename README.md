@@ -1,79 +1,64 @@
-<h1 align="center">Hi there, I'm Ilhaan 💗</h1>
+<div align="center">
 
-<p align="center"><b>Senior Service Desk Analyst</b> · NHS · London 📍</p>
+# Hi, I'm Illy 🩷
 
-<p align="center"><i>Fixing things properly so they stay fixed, and building my way into cloud &amp; infrastructure ✨</i></p>
+**Senior Service Desk Analyst in the NHS · building towards infrastructure and cloud engineering**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ilhaansiyad"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-EC4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ilhaansiyad-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhaansiyad)
 
----
-
-## 💗 Right now
-
-| | |
-|---|---|
-| 🌱 **Learning** | Azure (AZ-900, AZ-140), CompTIA Network+ & Security +, PowerShell, Python |
-| 🛠️ **Building** | My first lab write-up: Azure VM backup and restore |
-| 🎯 **Next up** | Git workflows, small PowerShell scripts, the Azure Cloud Resume Challenge |
-| 💬 **Ask me about** | Microsoft 365, Active Directory, ServiceNow, service desk triage |
+</div>
 
 ---
 
-## 🧰 Skills
+## 💼 What I do at work
 
-| | Skills | Level |
-|---|---|---|
-| 🎧 **Support and admin** | ![Microsoft 365](https://img.shields.io/badge/MICROSOFT_365-BE185D?style=flat-square&logo=microsoftoffice&logoColor=white) ![Active Directory](https://img.shields.io/badge/ACTIVE_DIRECTORY-EC4899?style=flat-square) ![ServiceNow](https://img.shields.io/badge/SERVICENOW-F472B6?style=flat-square&logo=servicenow&logoColor=white) ![Intune](https://img.shields.io/badge/INTUNE_(MOBILE)-BE185D?style=flat-square) ![Windows 11](https://img.shields.io/badge/WINDOWS_11-EC4899?style=flat-square&logo=windows11&logoColor=white) | Daily, at work |
-| ☁️ **Cloud** | ![Azure](https://img.shields.io/badge/AZURE-F472B6?style=flat-square&logo=microsoftazure&logoColor=white) | Learning, guided labs |
-| ⌨️ **Scripting** | ![PowerShell](https://img.shields.io/badge/POWERSHELL-EC4899?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/PYTHON-BE185D?style=flat-square&logo=python&logoColor=white) | Learning, early days |
-| 🌐 **Networking** | ![CompTIA Network+](https://img.shields.io/badge/COMPTIA_NETWORK+-F472B6?style=flat-square) | Studying |
+I handle complex Microsoft 365, Active Directory, Intune and Windows incidents across a multi-site NHS Trust.
 
----
+- 🔍 **Root cause analysis:** traced a Power Apps access fault to a disabled service plan in the M365 E3 licence, then built a self-service request so it couldn't happen again
+- 🧩 **Problem management:** linked a large number of related incidents under one parent record and escalated with evidence, leading to a central fix
+- ⚙️ **ServiceNow administrator:** I build catalog items, request forms and templates
+- 📁 **SharePoint and Exchange Online:** site and permission management, mailbox sizes, clean-up and retention reporting
+- 📧 **NHSmail Local Administrator:** accounts, shared mailboxes and access through the national Admin Hub
+- 🛡️ **Security and compliance:** Microsoft Purview eDiscovery exports and MFA exemption reviews, working with Cyber Security and Information Governance under UK GDPR
+- 🚦 **Change and release:** tested an NHS smartcard credential update before Trust-wide release
+- 📚 **Knowledge sharing:** I lead triage for the desk, write knowledge articles and coach colleagues
 
-## 🗺️ My learning roadmap
-
-- ✅ CoreView Admin Hub: all seven role-based paths
-- 🔄 CompTIA Network+
-- 🔄 AZ-900 and AZ-140 (Azure fundamentals and Azure Virtual Desktop), with a mentor
-- 🔄 PowerShell and Python basics
-- ⬜ AZ-104 (Azure Administrator)
-- ⬜ Git workflows, Terraform and GitHub Actions
-
----
-
-## 🚀 Projects
+## 🧪 What I'm building
 
 | Project | What it covers | Status |
-|---|---|---|
-| Azure VM backup and restore lab | Backing up and restoring an Azure virtual machine | 🔄 In progress |
-| PowerShell basics | Small scripts using a Microsoft 365 developer sandbox | ⬜ Planned |
+| --- | --- | --- |
+| Azure VM backup and restore lab | Backing up and restoring an Azure virtual machine | 🩷 In progress |
+| PowerShell basics | Small scripts in a Microsoft 365 developer sandbox | ⏳ Planned |
 
-> My Azure labs are guided sessions with a mentor and are built in lab or sandbox environments. Nothing here comes from my workplace systems or data.
+*My Azure labs are guided sessions with a mentor, built in lab or sandbox environments. Nothing here comes from my workplace systems or data.*
+
+## 🛠️ Tools I use
+
+**At work**
+
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-ff69b4?style=flat-square&logo=microsoft&logoColor=white)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-ff69b4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active%20Directory-ff8fc7?style=flat-square&logo=windows&logoColor=white)
+![Intune](https://img.shields.io/badge/Intune-ff8fc7?style=flat-square&logo=microsoft&logoColor=white)
+![SharePoint](https://img.shields.io/badge/SharePoint-ffa3d1?style=flat-square&logo=microsoftsharepoint&logoColor=white)
+![Exchange](https://img.shields.io/badge/Exchange%20Online-ffa3d1?style=flat-square&logo=microsoftoutlook&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-ffb6d9?style=flat-square&logo=servicenow&logoColor=white)
+![Purview](https://img.shields.io/badge/Purview-ffb6d9?style=flat-square&logo=microsoft&logoColor=white)
+
+**Learning**
+
+![Azure](https://img.shields.io/badge/Azure-ff69b4?style=flat-square&logo=microsoftazure&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-ff8fc7?style=flat-square&logo=powershell&logoColor=white)
+
+## 📚 Currently studying
+
+- CompTIA Network+
+- AZ-900 and AZ-140 (Azure fundamentals and Azure Virtual Desktop)
 
 ---
 
-<details>
-<summary><b>💼 What I do day to day</b></summary>
-<br>
+<div align="center">
 
-- Resolve complex Microsoft 365, Windows, Active Directory and access issues on a service desk supporting around 15,000 users
-- Triage incoming incidents and take difficult tickets through to a fix
-- Build ServiceNow templates and knowledge articles so recurring problems stop turning into tickets
-- Spot patterns across tickets, for example grouping 60+ related incidents under one parent so a single fix could be deployed centrally
-- Train and coach colleagues
+🩷 Open to escalation, 3rd line, infrastructure and Microsoft 365 engineering roles
 
-</details>
-
-<details>
-<summary><b>📊 My GitHub stats</b></summary>
-<br>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ilhaansiyad&show_icons=true&title_color=BE185D&text_color=9D174D&icon_color=EC4899&bg_color=FFF1F5&border_color=FBCFE8" alt="Ilhaan's GitHub stats" />
-</p>
-</details>
-
----
-
-<p align="center"><i>Small steps, every day. 💗</i></p>
+</div>
