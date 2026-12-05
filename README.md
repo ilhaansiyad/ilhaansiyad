@@ -2,7 +2,7 @@
 
 # Hi, I'm Illy 🩷
 
-**Senior Service Desk Analyst in the NHS · building towards infrastructure and cloud engineering**
+**Senior Service Desk Analyst in the NHS · building towards infrastructure, cloud and digital project delivery**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ilhaansiyad-ff69b4?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilhaansiyad)
 
@@ -22,6 +22,14 @@ I handle complex Microsoft 365, Active Directory, Intune and Windows incidents a
 - 🛡️ **Security and compliance:** Microsoft Purview eDiscovery exports and MFA exemption reviews, working with Cyber Security and Information Governance under UK GDPR
 - 🚦 **Change and release:** tested an NHS smartcard credential update before Trust-wide release
 - 📚 **Knowledge sharing:** I lead triage for the desk, write knowledge articles and coach colleagues
+
+## 📋 Project delivery
+
+I enjoy the delivery side of digital change as much as the technical side, and I'm building towards digital project management.
+
+- 🚀 **New NHS single sign-in app:** coordinated the technical assessment, DPIA and senior sign-off with the national NHSmail team, within a campaign deadline
+- 📝 **ServiceNow builds:** taken request forms from requirements through build, testing and go-live
+- 🤝 **Stakeholders:** I work across Information Governance, Cyber Security, deskside support, suppliers and national NHS teams
 
 ## 🧪 What I'm building
 
@@ -54,11 +62,12 @@ I handle complex Microsoft 365, Active Directory, Intune and Windows incidents a
 
 - CompTIA Network+
 - AZ-900 and AZ-140 (Azure fundamentals and Azure Virtual Desktop)
+- PRINCE2 Foundation, 7th edition (next up)
 
 ---
 
 <div align="center">
 
-🩷 Open to escalation, 3rd line, infrastructure and Microsoft 365 engineering roles
+🩷 Open to escalation, 3rd line, infrastructure, Microsoft 365 and digital project roles
 
 </div>
